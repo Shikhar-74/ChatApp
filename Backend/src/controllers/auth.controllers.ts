@@ -3,7 +3,6 @@ import {User} from "../models/users";
 import bcrypt from "bcryptjs";
 import { generateToken } from "../utils/generateToken";
 
-// ---------------- SIGNUP ----------------
 export const signup = async (req: Request, res: Response) => {
   try {
     const { name, email, password } = req.body;
